@@ -1,0 +1,13 @@
+.aa{
+    text-align: center;
+    background-size:contain;
+    background-image: url(https://th.bing.com/th/id/OIP.GB9NF_baK1FaseNCZlH8QQHaFj?w=184&h=138&c=7&r=0&o=7&pid=1.7&rm=3);
+    color: white;
+}       
+    .CC{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+     
+}
